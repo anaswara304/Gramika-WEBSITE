@@ -22,3 +22,10 @@ You can view and interact with the live deployed application here:
 ## 💾 Local Development 
 To host this ecosystem locally for development, ensure `mongodb` is accessible or map a Mongo string to `MONGO_URI` across `.env` instances. 
 Navigate to `server\` and run `npm run dev`. Then on the project root, run `npm run dev`.
+
+## Team members
+Anaswara
+Anu
+Gopika
+Melna
+Rameesa
